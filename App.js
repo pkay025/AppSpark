@@ -9,7 +9,6 @@ import Settings from './Screens/Settings';
 import Statistics from './Screens/Statistics';
 import { ThemeProvider } from './Styles/ThemeContext';
 import { useTheme } from './Styles/ThemeContext';
-
 import { NavigationContainer, DefaultTheme, DarkTheme } from '@react-navigation/native';
 import { createBottomTabNavigator } from '@react-navigation/bottom-tabs';
 

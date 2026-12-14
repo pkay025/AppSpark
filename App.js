@@ -15,8 +15,8 @@ import { createBottomTabNavigator } from '@react-navigation/bottom-tabs';
 const Tab = createBottomTabNavigator();
 function AppComponents() {
   const theme  = useTheme();
-  const navigationTheme = theme.isDarkMode ? DarkTheme : DefaultTheme;
   
+  const navigationTheme = theme.isDarkMode ? DarkTheme : DefaultTheme;
   return (
     <NavigationContainer theme={navigationTheme} style={styles.container}>
       <StatusBar barStyle={'light-content'}/>
